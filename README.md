@@ -16,12 +16,12 @@ Open System Settings > Colors & Themes > Window Decorations.
 
 Select Pinguins and click Apply. (Tip: if KWin caches the previous theme, switch briefly to another theme > Apply and back to Pinguins).
 
-How It Works
+## How It Works
 
-    close.svg, maximize.svg, minimize.svg: Custom penguin button graphics.
+   close.svg, maximize.svg, minimize.svg: Custom penguin button graphics.
 
-    decoration.svg: Window frame, rounded corners, and shadow (adapted from Monochrome).
+   decoration.svg: Window frame, rounded corners, and shadow (adapted from Monochrome).
 
-    metadata.desktop: Theme metadata so KDE lists and identifies the decoration.
+   metadata.desktop: Theme metadata so KDE lists and identifies the decoration.
 
-    Pinguinsrc: Layout and appearance settings (button size/spacing, padding, title alignment, and colors).
+   Pinguinsrc: Layout and appearance settings (button size/spacing, padding, title alignment, and colors).
